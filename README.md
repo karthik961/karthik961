@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-Hi, I'm Karthik! 👋 A Computer Science graduate student at George Mason University, passionate about Software Engineering, AI, and Cloud Infrastructure.<br><br>- 🔭 **Currently working on:** AI-powered applications and cloud-native systems.<br>- 👯 **Looking to collaborate on:** AI, open-source, and DevOps projects.<br>- 🤝 **Looking for help with:** Production-grade AI infrastructure and MLOps.<br>- 🌱 **Currently learning:** Distributed systems, infrastructure automation, and scalable AI deployment.<br>- 💬 **Ask me about:** Python, Generative AI, RAG, Docker, and Kubernetes.<br>- ⚡ **Fun fact:** I was an NCC Naval Wing cadet, and I prefer coffee over tea!
+Hi, I'm Karthik! 👋 A Computer Science graduate student at George Mason University, passionate about Software Engineering, AI, and Cloud Infrastructure.<br><br>- 🔭 **Currently working on:** AI-powered applications and cloud-native systems.<br>- 👯 **Looking to collaborate on:** AI, open-source, and DevOps projects.<br>- 🤝 **Looking for help with:** Production-grade AI infrastructure and MLOps.<br>- 🌱 **Currently learning:** Distributed systems, infrastructure automation, and scalable AI deployment.<br>- 💬 **Ask me about:** Python, Generative AI, RAG, Docker, and Kubernetes.<br>-
 
 
 ## 🌐 Socials:
